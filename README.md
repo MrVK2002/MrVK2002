@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Leo Liang! 👋
 
-<!--
-**MrVK2002/MrVK2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+02年，全栈开发者，来自中国深圳，专注工业软件、设备物联网与前后端开发 🏭
 
-Here are some ideas to get you started:
+平时也会在 GitHub 上做一些个人的小项目 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🔭 目前从事企业级后端与全栈开发，专注复杂业务系统、物联网数据与前端可视化场景。
+
+💡 我正在持续投入 **工业物联网** 方向，喜欢探索新技术，也喜欢把复杂业务落地成真正好用的系统。
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MrVK2002)
+
+## 技术栈
+
+[![My Skills](https://skillicons.dev/icons?i=java,spring,js,ts,vue,mysql,redis,mongodb,docker,nginx,jenkins,linux,bash,git,idea,vscode,nodejs,python&perline=18)](https://skillicons.dev)
