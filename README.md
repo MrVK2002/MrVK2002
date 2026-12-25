@@ -4,6 +4,8 @@
 
 平时也会在 GitHub 上做一些个人的小项目 🛠️
 
+<img width="112" height="112" alt="G14" src="https://github.com/user-attachments/assets/a8c357bd-3686-41e3-b8c5-8e70070976b5" />
+
 ---
 
 🔭 目前从事企业级后端与全栈开发，专注复杂业务系统、物联网数据与前端可视化场景。
