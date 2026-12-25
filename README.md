@@ -1,10 +1,10 @@
 ## Hi, I'm Leo Liang! 👋
 
+<img width="112" height="112" alt="G14" src="https://github.com/user-attachments/assets/a8c357bd-3686-41e3-b8c5-8e70070976b5" />
+
 02年，全栈开发者，来自中国深圳，专注工业软件、设备物联网与前后端开发 🏭
 
 平时也会在 GitHub 上做一些个人的小项目 🛠️
-
-<img width="112" height="112" alt="G14" src="https://github.com/user-attachments/assets/a8c357bd-3686-41e3-b8c5-8e70070976b5" />
 
 ---
 
